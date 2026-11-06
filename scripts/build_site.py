@@ -6,6 +6,7 @@ sys.path.insert(0, str(__import__("pathlib").Path(__file__).resolve().parent))
 from common import *
 import salary as S
 import pages_labor
+import pages_leave
 import pages_yearend
 
 DUP = set()
@@ -460,6 +461,10 @@ def page_home(meta, cs, cap):
 <a class="card" href="/severance/"><b>퇴직금 계산</b><span>월급·근속기간별 퇴직금과 세금</span></a>
 <a class="card" href="/unemployment/"><b>실업급여 2026</b><span>하한 66,048원·상한 68,100원</span></a>
 <a class="card" href="/weekly-holiday/"><b>주휴수당·최저임금</b><span>시급별 월급 환산(2026·2027)</span></a>
+<a class="card" href="/parental-leave/"><b>육아휴직 급여</b><span>월급별 12개월 급여·6+6 부모육아휴직</span></a>
+<a class="card" href="/maternity-leave/"><b>출산휴가 급여</b><span>중소기업·대규모기업 90일 급여</span></a>
+<a class="card" href="/annual-leave/"><b>연차수당</b><span>월급·미사용 일수별 계산</span></a>
+<a class="card" href="/overtime/"><b>연장근로수당</b><span>초과근무·야간 가산 계산</span></a>
 </div>
 <p class="lead">우아연봉은 국민연금공단의 가입 사업장 내역(%(ym)s 기준)을 이용해 직원 %(minn)s명 이상 법인 %(nc)s곳의 직원 수, 추정 평균연봉, 최근 1년 입사·퇴사 규모를 보여 드립니다. 추정 방식과 한계는 <a href="/about/">산정 기준</a>에서 공개합니다.</p>
 <script src="/assets/js/search.js"></script>
@@ -571,6 +576,7 @@ def main():
     hub_pages(); page_calculator()
     print("labor pages", pages_labor.all_pages())
     print("yearend pages", pages_yearend.all_pages())
+    print("leave pages", pages_leave.all_pages())
     # 업종
     inds = [page_industry(k, lst, meta, cap) for k, lst in ind.items() if len(lst) >= 15 and k not in ("000000", "")]
     page_industry_index(inds)
