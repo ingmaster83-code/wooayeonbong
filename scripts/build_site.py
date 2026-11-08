@@ -8,6 +8,7 @@ import salary as S
 import pages_labor
 import pages_leave
 import pages_yearend
+import pages_insurance
 
 DUP = set()
 DUP2 = set()
@@ -577,6 +578,7 @@ def main():
     print("labor pages", pages_labor.all_pages())
     print("yearend pages", pages_yearend.all_pages())
     print("leave pages", pages_leave.all_pages())
+    print("insurance pages", pages_insurance.all_pages())
     # 업종
     inds = [page_industry(k, lst, meta, cap) for k, lst in ind.items() if len(lst) >= 15 and k not in ("000000", "")]
     page_industry_index(inds)
