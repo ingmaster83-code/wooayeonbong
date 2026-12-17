@@ -484,7 +484,7 @@ def page_about(meta, cap):
 <h2 class="group-title">🧮 실수령액</h2>
 <p class="lead">2026년 근로자 부담 요율을 적용합니다: 국민연금 4.75%(기준소득월액 상한 월 {CAP}원), 건강보험 3.595%, 장기요양보험 건강보험료의 13.14%, 고용보험 0.9%. 소득세는 연말정산 방식(근로소득공제 → 인적공제 → 4대보험료 공제 → 세율표 → 근로소득세액공제)으로 연 세액을 계산해 12로 나눈 근사값이고 지방소득세는 소득세의 10%입니다. 비과세 식대 월 20만원과 공제대상 가족 수를 가정으로 두며 상여·수당·연말정산 환급은 반영하지 않습니다. 실제 원천징수액(간이세액표)과 차이가 있을 수 있습니다.</p>
 <h2 class="group-title">📬 문의·정정</h2>
-<p class="lead">회사명 삭제·정정 요청이나 오류 제보는 <a href="mailto:ingmaster83@gmail.com">ingmaster83@gmail.com</a> 으로 보내 주세요. 사업장 정보는 모두 공공데이터이며 개인을 식별할 수 있는 정보는 다루지 않습니다.</p>
+<p class="lead">회사명 삭제·정정 요청이나 오류 제보는 <a href="mailto:wooahouse02@gmail.com">wooahouse02@gmail.com</a> 으로 보내 주세요. 사업장 정보는 모두 공공데이터이며 개인을 식별할 수 있는 정보는 다루지 않습니다.</p>
 """.replace("{CAP}", won(cap))
     write("/about/", layout("/about/", "산정 기준과 데이터 출처", "우아연봉의 회사별 추정 평균연봉, 입사·퇴사 통계, 실수령액 계산 기준과 한계를 공개합니다.", body, None, [("홈", "/"), ("산정 기준", "/about/")]), "0.5")
 
@@ -495,7 +495,7 @@ def page_privacy():
 <h3>자동 수집 정보</h3><p class="lead">서비스 개선을 위해 Google Analytics로 방문자 수·페이지뷰 등 익명 통계를 수집하며, Google AdSense와 쿠팡 파트너스는 맞춤 광고를 위해 쿠키를 사용할 수 있습니다. 쿠키는 브라우저 설정에서 비활성화할 수 있습니다. (<a href="https://policies.google.com/privacy">Google 개인정보처리방침</a>, <a href="https://policies.google.com/technologies/ads">Google 광고 정책</a>)</p>
 <h3>공공데이터</h3><p class="lead">서비스는 국민연금공단이 공개한 가입 사업장 내역(법인 사업장의 집계 수치)만 사용하며 개인을 식별할 수 있는 정보는 포함하지 않습니다.</p>
 <h3>쿠팡 파트너스</h3><p class="lead">일부 페이지에는 쿠팡 파트너스 활동의 일환으로 광고가 포함되어 있으며 이에 따른 수수료를 제공받을 수 있습니다.</p>
-<h3>문의</h3><p class="lead"><a href="mailto:ingmaster83@gmail.com">ingmaster83@gmail.com</a></p>
+<h3>문의</h3><p class="lead"><a href="mailto:wooahouse02@gmail.com">wooahouse02@gmail.com</a></p>
 <p class="note">최종 수정일: 2026년 10월 18일</p>
 """
     write("/privacy/", layout("/privacy/", "개인정보처리방침", "우아연봉 개인정보처리방침", body, None, [("홈", "/"), ("개인정보처리방침", "/privacy/")]), sitemap=False)
